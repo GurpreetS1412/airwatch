@@ -1,7 +1,7 @@
 # AirWatch
 
 Air quality today and a forecast for tomorrow, in simple words.
-IBM-CBSE AI project, group B6, Mukandal Public School, Class 12 B.
+IBM-CBSE AI project, group B6, Mukand Lal Public School, Class 12 B.
 
 Team: Gurpreet Singh, Goransh, Divyanshu, Harman Vaglay, Inderjeet.
 
